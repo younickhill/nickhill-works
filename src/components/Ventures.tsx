@@ -23,7 +23,7 @@ export default function Ventures() {
           </p>
         </div>
 
-        {/* Featured Emerging Venture Editorial Card */}
+        {/* Featured Live Venture Editorial Card */}
         <div className="mt-16 border border-white/15 bg-[#050505]">
           <div className="grid lg:grid-cols-12">
             {/* Left Content Column */}
@@ -31,11 +31,11 @@ export default function Ventures() {
               <div>
                 <div className="flex flex-wrap items-center gap-4">
                   <span className="inline-flex items-center gap-2 border border-white/25 bg-white/[0.03] px-3.5 py-1.5 font-mono text-[11px] tracking-[0.2em] uppercase text-neutral-200">
-                    <span className="h-1.5 w-1.5 bg-white" />
-                    Emerging Venture
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                    Live Beta
                   </span>
                   <span className="font-mono text-[11px] tracking-[0.2em] uppercase text-neutral-500">
-                    Venture 01 — In Development
+                    Venture 01 — Available Now
                   </span>
                 </div>
 
@@ -49,10 +49,9 @@ export default function Ventures() {
                 </p>
 
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-neutral-400">
-                  SiteBrief AI is our first planned studio product—currently in
-                  active design and validation as we explore how structured AI
-                  workflows can simplify the path from raw business idea to a
-                  clear, high-craft web presence.
+                  SiteBrief AI is our first studio product—turning a raw
+                  business idea into an agency-grade website brief, sitemap,
+                  homepage architecture, and visual direction in seconds.
                 </p>
               </div>
 
@@ -70,7 +69,7 @@ export default function Ventures() {
                   href="#contact"
                   className="group inline-flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-neutral-400 transition-colors hover:text-white"
                 >
-                  <span>Follow progress or collaborate</span>
+                  <span>Share feedback or collaborate</span>
                   <span className="transition-transform duration-200 group-hover:translate-x-1">
                     →
                   </span>
@@ -86,7 +85,7 @@ export default function Ventures() {
                     Status
                   </p>
                   <p className="mt-2 text-sm text-neutral-200">
-                    Planned / Early Studio Concept
+                    Live Beta — Free to Try
                   </p>
                 </div>
                 <div className="border-t border-white/10 pt-6">
@@ -108,8 +107,7 @@ export default function Ventures() {
               </div>
 
               <p className="mt-10 border-t border-white/10 pt-6 font-mono text-[11px] leading-relaxed text-neutral-500">
-                * Currently an emerging studio initiative, not yet an
-                established commercial release.
+                Built and operated in-house by NICKHILL WORKS.
               </p>
             </div>
           </div>
