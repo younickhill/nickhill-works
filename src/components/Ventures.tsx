@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Ventures() {
   return (
     <section
@@ -54,10 +56,19 @@ export default function Ventures() {
                 </p>
               </div>
 
-              <div className="mt-10 border-t border-white/10 pt-8">
+              <div className="mt-10 flex flex-wrap items-center gap-8 border-t border-white/10 pt-8">
+                <Link
+                  href="/sitebrief"
+                  className="group inline-flex items-center gap-3 bg-white px-6 py-3.5 text-xs font-semibold tracking-[0.2em] uppercase text-black transition-all duration-200 hover:bg-neutral-200"
+                >
+                  <span>Try SiteBrief AI</span>
+                  <span className="transition-transform duration-200 group-hover:translate-x-1">
+                    →
+                  </span>
+                </Link>
                 <a
                   href="#contact"
-                  className="group inline-flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-white transition-colors hover:text-neutral-300"
+                  className="group inline-flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-neutral-400 transition-colors hover:text-white"
                 >
                   <span>Follow progress or collaborate</span>
                   <span className="transition-transform duration-200 group-hover:translate-x-1">
@@ -93,7 +104,6 @@ export default function Ventures() {
                   <p className="mt-2 text-sm text-neutral-200">
                     NICKHILL WORKS Studio
                   </p>
-                  
                 </div>
               </div>
 
